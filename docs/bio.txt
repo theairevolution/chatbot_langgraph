@@ -1,0 +1,33 @@
+Leonardo Favaretto is a Brazilian data scientist and machine learning engineer known for his work in large-scale predictive systems, generative AI applications, and production-grade machine learning architectures across industries including e-commerce, healthcare, finance, and real estate.
+
+Early Life and Education
+
+Favaretto earned his Bachelor's degree in Economics from the Universidade Federal de Santa Catarina (UFSC) in 2015. During his undergraduate studies, he participated in an exchange program in Finance at the University of Münster in Germany in 2014.
+
+He later completed a Master's degree in Economics with a focus on Computational Economics at UFSC (2017–2019). In 2020, he began a PhD in Economics at the same institution, though the program was not completed.
+
+Career
+
+Favaretto began his career as a Data Scientist at Aquarela Knowledge and Innovation (2018–2019), where he worked on machine learning modeling and full-stack analytical solutions using R and Shiny.
+
+He later joined Neoway Business Solutions (2019–2021), developing end-to-end machine learning and statistical models focused on risk and credit applications.
+
+In 2021, he worked as a Senior Data Scientist at Trybe, building automation and credit assessment solutions using convolutional neural networks (CNNs), natural language processing (NLP), and optical character recognition (OCR).
+
+From 2021 to 2022, Favaretto served as a Machine Learning Engineer at inGaia, where he developed real-time credit risk assessment systems and implemented feature stores using AWS cloud infrastructure.
+
+He subsequently joined Quanto (2022–2023), contributing to open finance and risk assessment systems through scalable microservices and API-based architectures.
+
+In 2023, as a Senior Software Developer at Eyecare Health, he architected and deployed real-time computer vision and machine learning services for healthcare diagnostics.
+
+In 2024, Favaretto became Lead Machine Learning Engineer at BuildIT of AZ, leading teams working on large language models (LLMs) and computer vision systems using TensorFlow and PyTorch.
+
+He later joined Mercado Livre Brasil (2024–2025) as a Senior Machine Learning Engineer, where he developed predictive models to estimate delivery lead times for millions of packages and participated in proof-of-concept work involving LLM-based hazardous material detection.
+
+In 2025, Favaretto became Solution Owner Architect at Grupo Boticário. In this role, he designs and architects machine learning and generative AI solutions, including chatbot systems, LLM-based APIs, batch data pipelines, and multimodel endpoints for predictive maintenance.
+
+Technical Contributions and Expertise
+
+Favaretto’s work spans machine learning, deep learning, computer vision, natural language processing, and generative AI. He has contributed to the design and deployment of scalable production systems leveraging cloud platforms such as AWS and Google Cloud Platform (GCP). His technical stack includes Python, R, SQL, TensorFlow, PyTorch, Scikit-learn, Docker, Spark, MLflow, SageMaker, Airflow, and Linux-based infrastructure.
+
+He is recognized for bridging data science and software engineering practices, emphasizing end-to-end system design, MLOps, and the deployment of machine learning systems in high-scale production environments.
